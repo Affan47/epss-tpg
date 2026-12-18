@@ -125,3 +125,8 @@ the selection rule and the thresholds chosen on validation. The checkpoints also
 record a short hash of the code that produced them. Some files were edited for this
 release (paths and comments only); `experiments/SOURCE_CHANGES.json` lists the
 original and the released hash of each of them.
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The datasets and trained models
+are published separately on Zenodo, under the terms stated in their records.
