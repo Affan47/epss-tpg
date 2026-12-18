@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-property-graph-local"
+version = "0.1.0"
+description = "Text property graph library"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["tpg", "tpg.schema", "tpg.frontends", "tpg.passes", "tpg.exporters", "tpg.utils"]
+
+[tool.setuptools.package-dir]
+tpg = "01_core/tpg"
+
